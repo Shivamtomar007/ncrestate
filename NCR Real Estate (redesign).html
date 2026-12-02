@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0d0c">
+<title>NCR Real Estate | Homes across Delhi, Gurugram, Noida, Ghaziabad and Faridabad</title>
+<meta name="description" content="Find verified homes across the National Capital Region, matched to your budget and lifestyle, with an advisor on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0d0c;--bg2:#151513;--bg3:#1d1d1a;--tx:#f3efe6;--mut:#9a968c;--line:rgba(255,255,255,.09);--acc:#ffb938;--acc2:#ff7a45;--ok:#4ade80;
+--f:'Geist',system-ui,-apple-system,sans-serif;--m:'Geist Mono',ui-monospace,Menlo,monospace;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root{--bg:#f6f3ec;--bg2:#fff;--bg3:#ece8dd;--tx:#15140f;--mut:#69665c;--line:rgba(0,0,0,.1);color-scheme:light}}
+.dk{--bg:#0d0d0c;--bg2:#151513;--bg3:#1d1d1a;--tx:#f3efe6;--mut:#9a968c;--line:rgba(255,255,255,.09);color:var(--tx)}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 1rem/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{letter-spacing:-.035em;line-height:1.04;font-weight:700}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:110px 0}.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.eyebrow{font:500 .78rem var(--m);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}.eyebrow.c{text-align:center;color:var(--mut)}
+.sh{margin-bottom:46px}.sh h2{font-size:clamp(2.2rem,5vw,3.8rem);max-width:18ch}.lead{color:var(--mut);max-width:48ch;margin-top:14px;font-size:1.05rem}
+.grad{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:600 .95rem var(--f);padding:14px 24px;border-radius:999px;background:var(--acc);color:#1a1100;text-decoration:none;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .6s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px var(--acc)}.btn:hover::after{transform:translateX(120%)}
+.btn.ghost{background:transparent;color:var(--tx);border:1px solid var(--line);backdrop-filter:blur(6px)}.btn.ghost:hover{border-color:var(--acc);box-shadow:none}
+.btn.sm{padding:10px 18px;font-size:.88rem}
+.rv{opacity:0;transform:translateY(46px);filter:blur(6px);transition:opacity .8s,transform .9s cubic-bezier(.2,.8,.2,1),filter .8s}
+.rv.z{transform:scale(.94) translateY(30px)}.rv.on{opacity:1;transform:none;filter:none}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;padding:calc(12px + env(safe-area-inset-top,0px)) 0 12px;transition:background .3s,border-color .3s;border-bottom:1px solid transparent;background:transparent}
+nav.solid{background:color-mix(in srgb,#0d0d0c 82%,transparent);backdrop-filter:blur(16px);border-color:var(--line)}
+.nb{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:inline-flex;align-items:baseline;gap:4px;text-decoration:none;font:700 1.25rem var(--f);letter-spacing:-.03em}.logo span{font:500 .85rem var(--m);color:var(--acc)}
+nav ul{display:flex;gap:26px;font-size:.92rem;color:var(--mut)}nav ul a{text-decoration:none;transition:color .2s}nav ul a:hover{color:var(--tx)}
+@media(max-width:900px){nav ul{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:150px 0 90px;background:radial-gradient(900px 500px at 78% 8%,rgba(255,185,56,.14),transparent 60%),radial-gradient(700px 500px at 5% 90%,rgba(255,122,69,.1),transparent 60%),#0d0d0c}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 75%)}
+.hero::after{content:"";position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;background:radial-gradient(380px circle at var(--hx,70%) var(--hy,30%),rgba(255,185,56,.12),transparent 65%)}
+.hg{position:relative;z-index:2;display:grid;grid-template-columns:1.02fr .98fr;gap:50px;align-items:center}
+@media(max-width:980px){.hg{grid-template-columns:1fr}}
+.tag{display:inline-flex;align-items:center;gap:10px;font:500 .78rem var(--m);color:var(--mut);padding:7px 14px;border:1px solid var(--line);border-radius:99px;margin-bottom:24px;background:rgba(255,255,255,.03)}
+.tag i{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 var(--ok);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.hero h1{font-size:clamp(2.7rem,6.4vw,5.2rem);font-weight:800}
+.ln{display:block;overflow:hidden;padding-bottom:.08em}.ln b{display:block;font-weight:inherit;transform:translateY(110%);animation:up .95s cubic-bezier(.2,.8,.2,1) forwards}
+.ln:nth-child(2) b{animation-delay:.12s}.ln:nth-child(3) b{animation-delay:.24s}@keyframes up{to{transform:none}}
+.sub{color:var(--mut);font-size:1.12rem;max-width:50ch;margin:24px 0 30px;opacity:0;animation:fade .9s .5s forwards}
+.cta{display:flex;gap:12px;flex-wrap:wrap;opacity:0;animation:fade .9s .65s forwards}@keyframes fade{to{opacity:1}}
+.trust{margin-top:30px;display:grid;gap:8px;color:var(--mut);font-size:.92rem;opacity:0;animation:fade .9s .8s forwards}
+.trust li::before{content:"";display:inline-block;width:14px;height:14px;margin-right:10px;vertical-align:-2px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M4 7.2l2 2 4-4.4' fill='none' stroke='%23062b14' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100%}
+/* mock */
+.mockw{perspective:1400px;opacity:0;animation:fade 1s .5s forwards}
+.mock{background:var(--bg2);border:1px solid var(--line);border-radius:22px;box-shadow:0 50px 100px -40px rgba(0,0,0,.9),0 0 0 1px rgba(255,185,56,.08);overflow:hidden;transition:transform .25s ease-out;transform-style:preserve-3d}
+.mh{display:flex;align-items:center;gap:12px;padding:13px 16px;border-bottom:1px solid var(--line);font-size:.82rem}.mh b{font-weight:600;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dots{display:flex;gap:6px}.dots i{width:10px;height:10px;border-radius:50%;background:var(--bg3)}
+.live{display:flex;align-items:center;gap:6px;font:500 .72rem var(--m);color:var(--ok)}.live i{width:7px;height:7px;border-radius:50%;background:var(--ok);animation:blink 1.2s infinite}@keyframes blink{50%{opacity:.25}}
+.mart{height:120px;overflow:hidden;position:relative}.mart svg{width:100%;height:100%;display:block}.mart::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,var(--bg2))}
+.mb{display:grid;grid-template-columns:1.15fr .85fr;gap:16px;padding:16px}
+@media(max-width:560px){.mb{grid-template-columns:1fr}}
+.chat{min-height:230px;display:flex;flex-direction:column;gap:10px;font-size:.86rem}
+.msg small{font:500 .68rem var(--m);color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.msg p{margin-top:3px;padding:10px 12px;border-radius:12px;background:var(--bg3);line-height:1.45}.msg.you p{background:rgba(255,185,56,.14);border:1px solid rgba(255,185,56,.25)}
+.cur::after{content:"";display:inline-block;width:2px;height:1em;background:var(--acc);margin-left:2px;vertical-align:-2px;animation:blink .8s infinite}
+.score{background:var(--bg3);border-radius:14px;padding:14px;font-size:.8rem}
+.sc-t{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px;color:var(--mut)}.sc-t b{font:700 1.7rem var(--f);color:var(--tx)}.sc-t small{font-size:.8rem;color:var(--mut)}
+.sb{display:grid;grid-template-columns:70px 1fr 28px;align-items:center;gap:8px;margin-bottom:9px;color:var(--mut)}.sb div{height:6px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden}
+.sb i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width 1.3s cubic-bezier(.2,.8,.2,1)}.sb em{font:500 .72rem var(--m);font-style:normal;color:var(--tx)}
+.note{margin-top:12px;display:inline-block;padding:4px 12px;border-radius:99px;background:rgba(74,222,128,.15);color:var(--ok);font:500 .72rem var(--m)}
+.mf{display:flex;justify-content:space-between;padding:11px 16px;border-top:1px solid var(--line);font:400 .72rem var(--m);color:var(--mut)}
+/* marquee */
+.marq{padding:46px 0;overflow:hidden;border-bottom:1px solid var(--line)}
+.mar{display:flex;width:max-content;gap:12px;margin-top:14px;animation:mv 46s linear infinite;mask-image:none}.mar.rev{animation-direction:reverse;animation-duration:56s}
+.marq:hover .mar{animation-play-state:paused}@keyframes mv{to{transform:translateX(-50%)}}
+.pill{white-space:nowrap;padding:10px 20px;border:1px solid var(--line);border-radius:99px;color:var(--mut);background:var(--bg2);font-size:.95rem;display:flex;align-items:center;gap:8px}.pill i{width:6px;height:6px;border-radius:50%;background:var(--acc)}
+/* tracks / story */
+.track{position:relative}.stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.story{height:380vh;background:#050a14}
+.sky{position:absolute;inset:0}.sky.n{background:linear-gradient(#040812,#0c1a33 70%,#1b2a4a)}.sky.m{background:linear-gradient(#10263f,#2d5c78 45%,#f0a257 100%);opacity:0}
+.stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 15% 20%,#fff,transparent),radial-gradient(1px 1px at 40% 12%,#fff,transparent),radial-gradient(1.5px 1.5px at 70% 22%,#fff,transparent),radial-gradient(1px 1px at 88% 12%,#fff,transparent),radial-gradient(1px 1px at 28% 38%,#fff,transparent),radial-gradient(1.5px 1.5px at 56% 34%,#fff,transparent)}
+.sun2{position:absolute;left:50%;bottom:16%;width:min(50vw,560px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff3d2 0 22%,#ffb95e 23% 52%,transparent 68%);transform:translate(-50%,70vh)}
+.sil{position:absolute;left:-3%;bottom:0;width:106%;height:44%}
+.stt{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;padding-bottom:12vh}
+.stt h2{font-size:clamp(2.4rem,7vw,6rem);max-width:15ch;font-weight:800}.w{opacity:.16}
+.stp{max-width:52ch;margin-top:26px;font-size:clamp(1rem,1.7vw,1.2rem);color:#d6dbe6;opacity:0}
+/* how */
+.how{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}@media(max-width:900px){.how{grid-template-columns:1fr;gap:30px}}
+.howh{position:sticky;top:110px}.howh h2{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+.steps li{display:grid;grid-template-columns:90px 1fr;gap:18px;padding:30px 0;border-top:1px solid var(--line);transition:padding .3s}.steps li:last-child{border-bottom:1px solid var(--line)}
+.num{font:500 .95rem var(--m);color:var(--acc)}.steps .num{font-size:2.4rem;font-weight:500;color:transparent;-webkit-text-stroke:1px var(--acc);transition:color .3s}
+.steps li:hover .num{color:var(--acc)}.steps h3,.f h3{font-size:1.6rem;margin-bottom:8px}.steps p,.f p{color:var(--mut)}
+/* spotlight */
+.sp{position:relative;overflow:hidden}.sp::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(255,185,56,.16),transparent 62%);opacity:0;transition:opacity .3s}.sp:hover::before{opacity:1}
+.sp>*{position:relative}
+/* cities */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.cd{border:1px solid var(--line);border-radius:22px;background:var(--bg2);cursor:pointer;text-align:left;color:var(--tx);font:inherit;padding:0;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s}
+.cd:hover{transform:translateY(-8px);border-color:rgba(255,185,56,.5)}.cd svg{display:block;width:100%;height:130px}
+.cd div{padding:18px 20px 20px}.cd h3{font-size:1.5rem}.cd small{display:block;color:var(--mut);margin:4px 0 14px;font-size:.88rem;min-height:3.9em}
+.cd span{font:500 .8rem var(--m);color:var(--acc)}
+/* features */
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.fgrid{grid-template-columns:1fr}}
+.f{padding:30px;border:1px solid var(--line);border-radius:22px;background:var(--bg)}.f .num{display:block;margin-bottom:34px}.f h3{font-size:1.35rem}
+/* quiz */
+.qz{position:relative;overflow:hidden;border-radius:30px;padding:clamp(24px,4vw,52px);min-height:440px;background:linear-gradient(150deg,#17171a,#0d0d0c);border:1px solid rgba(255,185,56,.25);box-shadow:0 40px 90px -50px rgba(255,185,56,.5)}
+.qz::before{content:"";position:absolute;width:520px;height:520px;right:-170px;top:-210px;border-radius:50%;background:radial-gradient(circle,rgba(255,185,56,.3),transparent 65%);animation:glow 6s ease-in-out infinite alternate;pointer-events:none}@keyframes glow{to{transform:translate(-60px,50px) scale(1.15)}}
+.qz>*{position:relative}.qd{display:flex;gap:8px;margin-bottom:28px}.qd i{flex:1;height:5px;border-radius:9px;background:rgba(255,255,255,.14);transition:background .4s}.qd i.on{background:var(--acc)}
+.qh{font-size:clamp(1.9rem,4.4vw,3.1rem);margin-bottom:26px;max-width:18ch}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.mo{font:600 1.05rem/1.3 var(--f);text-align:left;padding:24px 22px;min-height:96px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--tx);cursor:pointer;transition:transform .25s,background .25s,border-color .25s}
+.mo:hover{transform:translateY(-5px);background:rgba(255,185,56,.14);border-color:var(--acc)}
+.slide{animation:slide .55s cubic-bezier(.2,.8,.2,1)}@keyframes slide{from{opacity:0;transform:translateX(44px)}}
+.res{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:start}@media(max-width:860px){.res{grid-template-columns:1fr}}
+.best{border-radius:24px;padding:28px;background:linear-gradient(165deg,var(--a),var(--c));color:#fff}
+.best small{font:500 .75rem var(--m);text-transform:uppercase;letter-spacing:.1em;opacity:.9}.best h3{font-size:clamp(2.8rem,6vw,4.4rem);font-weight:800;margin:4px 0 6px}.best p{max-width:30ch}
+.fit{display:flex;align-items:flex-end;gap:14px;margin:18px 0 6px}.fitn{font:800 4.4rem/1 var(--f);display:flex;letter-spacing:-.04em}.fitn em{font-style:normal;font-size:2rem;align-self:flex-start;margin-top:.5rem}.fit span{font:500 .8rem var(--m);opacity:.85;padding-bottom:10px}
+.od{display:inline-block;height:1em;overflow:hidden;line-height:1}.odc{display:flex;flex-direction:column;transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}.odc i{display:block;height:1em;font-style:normal;line-height:1}
+.radar{width:190px;height:190px;color:#fff;display:block;margin:14px auto 0;overflow:visible}.rpoly{transform-origin:100px 100px;transform:scale(0);transition:transform 1.1s .2s cubic-bezier(.2,.8,.2,1)}.radar.on .rpoly{transform:scale(1)}
+.cb>div{display:grid;grid-template-columns:84px 1fr 40px;align-items:center;gap:10px;margin-bottom:8px;font-size:.88rem;color:var(--mut)}.cb b{font:500 .78rem var(--m);color:var(--tx)}
+.cb .bar{height:8px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden}.cb .bar i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.res h4{font:700 1.15rem var(--f);margin:22px 0 12px}
+.mhs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+/* homes */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.chips button{font:500 .88rem var(--f);padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--tx);cursor:pointer;transition:all .2s}
+.chips button:hover{border-color:var(--acc)}.chips button[aria-pressed="true"]{background:var(--acc);color:#1a1100;border-color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:22px;overflow:hidden;color:var(--tx);transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(255,185,56,.5)}.card svg{display:block;width:100%;height:170px}
+.card .in{padding:18px 20px 20px}.card small{font:500 .74rem var(--m);color:var(--acc);text-transform:uppercase;letter-spacing:.08em}.card h3{font-size:1.2rem;margin:6px 0 14px;letter-spacing:-.02em}
+.meta{display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:.88rem}.meta b{font:700 1.3rem var(--f);color:var(--tx);letter-spacing:-.02em}
+.visit{display:block;margin-top:14px;text-align:center;font:600 .85rem var(--f);padding:10px;border-radius:12px;border:1px solid var(--line);text-decoration:none;transition:all .2s}.visit:hover{background:var(--acc);color:#1a1100;border-color:var(--acc)}
+/* tabs */
+.tabs{position:relative;display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:34px}
+.tabs button{font:500 .95rem var(--f);padding:14px 20px;background:none;border:0;color:var(--mut);cursor:pointer;transition:color .2s}.tabs button[aria-selected="true"],.tabs button:hover{color:var(--tx)}
+.ind{position:absolute;bottom:-1px;height:2px;background:var(--acc);transition:left .4s cubic-bezier(.2,.8,.2,1),width .4s cubic-bezier(.2,.8,.2,1)}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;min-height:280px}@media(max-width:800px){.panel{grid-template-columns:1fr}}
+.panel h3{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:12px}.panel p{color:var(--mut);max-width:42ch}
+.tl{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:24px}.tl li{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateX(24px);animation:slide .6s forwards}
+.tl li:last-child{border:0}.tl li:nth-child(2){animation-delay:.15s}.tl li:nth-child(3){animation-delay:.3s}.tl li:nth-child(4){animation-delay:.45s}
+.tl i{flex:none;width:22px;height:22px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M4 7.2l2 2 4-4.4' fill='none' stroke='%23062b14' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100%}
+/* table */
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:22px;background:var(--bg2)}
+table{width:100%;border-collapse:collapse;min-width:720px}th,td{padding:18px 22px;text-align:left;border-bottom:1px solid var(--line)}tr:last-child td{border:0}
+th{font:500 .78rem var(--m);text-transform:uppercase;letter-spacing:.1em;color:var(--mut)}td{color:var(--mut)}td:first-child{color:var(--tx);font-weight:500}
+.us{background:rgba(255,185,56,.09);color:var(--tx)!important;font-weight:600}th.us{color:var(--acc)}
+/* faq */
+.fqw{max-width:860px}.fq{border-bottom:1px solid var(--line)}.fq:first-child{border-top:1px solid var(--line)}
+.fq button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;text-align:left;background:none;border:0;color:var(--tx);font:600 1.15rem var(--f);padding:24px 0;cursor:pointer;letter-spacing:-.01em}
+.fq button i{flex:none;width:28px;height:28px;border:1px solid var(--line);border-radius:50%;position:relative;transition:transform .35s,background .3s}
+.fq button i::before,.fq button i::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1.5px;background:var(--tx);transform:translate(-50%,-50%)}.fq button i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.fq.open button i{transform:rotate(45deg);background:var(--acc)}.fq.open button i::before,.fq.open button i::after{background:#1a1100}
+.fq .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1)}.fq.open .a{grid-template-rows:1fr}.fq .a>div{overflow:hidden}.fq .a p{color:var(--mut);padding-bottom:24px;max-width:62ch}
+/* cta */
+.ctaS{background:radial-gradient(800px 400px at 15% 0%,rgba(255,185,56,.14),transparent 60%),#0d0d0c}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}@media(max-width:860px){.cg{grid-template-columns:1fr}}
+.ctaS h2{font-size:clamp(2.6rem,6vw,4.8rem);font-weight:800}.ctaS .cta{opacity:1;animation:none;margin-top:28px}
+form{display:grid;gap:12px}
+input,select,textarea{width:100%;font:400 1rem var(--f);padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);color:var(--tx)}textarea{min-height:96px;resize:vertical}
+.pv{background:var(--bg2);border:1px dashed var(--line);border-radius:14px;padding:14px 16px;font-size:.9rem}.pv b{display:block;margin-bottom:4px;font:500 .72rem var(--m);text-transform:uppercase;letter-spacing:.1em;color:var(--acc)}.pv p{color:var(--tx)}
+.cta2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cta2 .ghost{grid-column:1/-1}
+.wa{background:#25d366;color:#062b14}.gm{background:var(--bg2);color:var(--tx);border:1px solid var(--line)}
+.fab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:45;width:56px;height:56px;border-radius:50%;background:#25d366;color:#062b14;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(0,0,0,.6);transition:transform .25s}.fab:hover{transform:scale(1.1)}
+.toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom,0px));transform:translate(-50%,160%);background:var(--tx);color:var(--bg);padding:14px 22px;border-radius:14px;font-weight:500;transition:transform .45s cubic-bezier(.2,.8,.2,1);z-index:60}.toast.on{transform:translate(-50%,0)}
+footer{background:#0d0d0c;border-top:1px solid var(--line);padding:70px 0 30px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}@media(max-width:760px){.fg{grid-template-columns:1fr 1fr}}
+.fg p{color:var(--mut);margin-top:14px;max-width:32ch;font-size:.92rem}.fg h4{font:500 .75rem var(--m);text-transform:uppercase;letter-spacing:.12em;color:var(--mut);margin-bottom:14px}.fg a:not(.logo){display:block;color:var(--tx);text-decoration:none;opacity:.8;padding:4px 0;font-size:.95rem}.fg a:not(.logo):hover{opacity:1;color:var(--acc)}
+.fb{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:50px;padding-top:24px;border-top:1px solid var(--line);color:var(--mut);font-size:.85rem}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;filter:none;transition:none}.mar,.qz::before,.tag i,.live i,.slide{animation:none}.ln b{transform:none;animation:none}.sub,.cta,.trust,.mockw{opacity:1;animation:none}}
+
+/* animated headings */
+.sw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.si{display:inline-block;transform:translateY(112%);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.sp-h.in .si{transform:none}
+/* flash card deck */
+.deck{height:640vh}.deck .stick{display:flex;align-items:center}
+.dg{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center;width:100%}
+@media(max-width:860px){.dg{grid-template-columns:1fr;gap:16px}}
+.dh h2{font-size:clamp(2rem,4.6vw,3.8rem);max-width:14ch}.dn{margin-top:24px;font:500 1.1rem var(--m);color:var(--acc);letter-spacing:.08em}
+.stackw{position:relative;height:min(52vh,430px);max-width:520px;width:100%;justify-self:center}
+.fc{position:absolute;inset:0;perspective:1400px;opacity:0}.fi{position:absolute;inset:0;transform-style:preserve-3d}
+.ff,.fb2{position:absolute;inset:0;border-radius:26px;padding:clamp(20px,4vw,36px);backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.ff{background:linear-gradient(160deg,var(--c1),var(--c2));color:#fff}.ff h3{font-size:clamp(1.7rem,3.6vw,2.7rem);max-width:14ch}
+.ff small{font:500 .74rem var(--m);opacity:.85;letter-spacing:.08em;text-transform:uppercase}.ff .num{font:700 3.2rem/1 var(--f);color:#fff;opacity:.5}
+.fb2{transform:rotateY(180deg);background:var(--bg2);border:1px solid rgba(255,185,56,.4);color:var(--tx);justify-content:flex-start;gap:18px}
+.fb2 .num{font:500 .8rem var(--m);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}.fb2 p{font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.45}
+/* word playground */
+.play{position:relative;height:600px;border-radius:30px;overflow:hidden;background:radial-gradient(600px 300px at 50% 0%,rgba(255,185,56,.1),transparent 70%),#0d0d0c;border:1px solid var(--line);user-select:none;-webkit-user-select:none}
+.zones{position:absolute;left:14px;right:14px;bottom:14px;height:160px;display:flex;gap:12px}
+.zone{flex:1;border:1.5px dashed rgba(255,255,255,.2);border-radius:18px;padding:10px 14px;color:var(--mut);transition:border-color .3s,background .3s}
+.zone b{font:500 .72rem var(--m);text-transform:uppercase;letter-spacing:.12em}.zone i{font:500 .8rem var(--m);font-style:normal;float:right;color:var(--acc)}
+.zone.hot{border-color:var(--acc);background:rgba(255,185,56,.09)}
+.wd{position:absolute;left:0;top:0;border:1px solid rgba(255,255,255,.22);background:#1d1d1a;color:#f3efe6;font:500 .95rem var(--f);padding:9px 16px;border-radius:99px;cursor:grab;touch-action:none;white-space:nowrap;transform-origin:0 0;box-shadow:0 8px 20px -10px #000}
+.wd:hover{border-color:var(--acc)}.wd.drag{cursor:grabbing;z-index:5;border-color:var(--acc);background:#2a2518}
+.wd.docked{transition:transform .45s cubic-bezier(.2,.8,.2,1)}.wd.pop{animation:popw .45s}@keyframes popw{50%{box-shadow:0 0 0 9px rgba(255,185,56,.25)}}
+.pw{margin-top:22px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}.pw p{color:var(--mut);max-width:62ch;font-size:.95rem}.pw .acts{margin:0}
+@media(max-width:700px){.play{height:640px}.zones{height:200px;gap:8px}.zone{padding:8px}.wd{font-size:.8rem;padding:7px 11px}}
+@media(prefers-reduced-motion:reduce){.si{transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav" class="dk"><div class="wrap nb">
+  <a class="logo" href="#top"><b>NCR</b><span>&lt;estate/&gt;</span></a>
+  <ul><li><a href="#cities">Cities</a></li><li><a href="#how">How it works</a></li><li><a href="#homes">Homes</a></li><li><a href="#faq">FAQ</a></li><li><a href="#match">Free match quiz</a></li></ul>
+  <a class="btn sm" id="navWa" target="_blank" rel="noopener noreferrer">Get started</a>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero dk" id="top">
+  <div class="wrap hg">
+    <div class="ht">
+      <span class="tag"><i></i>Delhi · Gurugram · Noida · Ghaziabad · Faridabad</span>
+      <h1><span class="ln"><b>Walk through your</b></span><span class="ln"><b>next home before</b></span><span class="ln"><b class="grad">you visit it.</b></span></h1>
+      <p class="sub">NCR Real Estate matches you with verified homes across the capital region, shows you the full picture, and walks you through every step with an advisor on WhatsApp.</p>
+      <div class="cta"><a class="btn" href="#match">Take the free match quiz</a><a class="btn ghost" id="heroWa" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></div>
+      <ul class="trust"><li>Title and RERA status checked before you travel</li><li>Matched to your budget and lifestyle</li><li>Replies on WhatsApp, any day</li></ul>
+    </div>
+    <div class="mockw"><div class="mock" id="mock">
+      <div class="mh"><span class="dots"><i></i><i></i><i></i></span><b>3 BHK · Golf Course Road, Gurugram</b><span class="live"><i></i>Live walkthrough</span></div>
+      <div class="mart" id="mockArt"></div>
+      <div class="mb">
+        <div class="chat" id="chat" aria-live="off"></div>
+        <div class="score">
+          <div class="sc-t"><span>Home score</span><b>4.2<small>/5</small></b></div>
+          <div class="sb"><span>Commute</span><div><i data-w="86"></i></div><em>4.3</em></div>
+          <div class="sb"><span>Value</span><div><i data-w="78"></i></div><em>3.9</em></div>
+          <div class="sb"><span>Paperwork</span><div><i data-w="94"></i></div><em>4.7</em></div>
+          <div class="sb"><span>Amenities</span><div><i data-w="82"></i></div><em>4.1</em></div>
+          <p class="note">Strong buy</p>
+        </div>
+      </div>
+      <div class="mf"><span>Sample walkthrough</span><span id="clock">04:43</span></div>
+    </div></div>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<section class="marq" aria-label="Popular areas"><p class="eyebrow c">Areas we cover</p><div class="mar" id="mar1"></div><div class="mar rev" id="mar2"></div></section>
+
+<!-- STORY: night to morning, words light up as you scroll -->
+<div class="track story dk" id="story"><div class="stick">
+  <div class="sky n"></div><div class="sky m" id="skyM"></div><div class="stars"></div><div class="sun2" id="sun2"></div>
+  <svg class="sil" id="sil" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <div class="wrap stt"><p class="eyebrow">Why NCR Real Estate</p>
+    <h2 id="stH" data-t="You know your budget. Do you know the neighbourhood?"></h2>
+    <p class="stp" id="stP">Most buyers who regret a purchase had the money. They missed the commute, the paperwork or the fine print. Listing sites give you photos. We give you the full picture, and an advisor who stays until you have the keys.</p>
+  </div>
+</div></div>
+
+<!-- HOW IT WORKS -->
+<section id="how"><div class="wrap how">
+  <div class="howh"><p class="eyebrow">How it works</p><h2>Four steps from search to keys.</h2><p class="lead">No scheduling maze. Start on WhatsApp whenever you are ready.</p></div>
+  <ol class="steps">
+    <li class="rv"><span class="num">01</span><div><h3>Pick your city</h3><p>Take the free match quiz or choose a city yourself. Prices, areas and homes follow.</p></div></li>
+    <li class="rv"><span class="num">02</span><div><h3>Tell us what matters</h3><p>Budget, commute, green space, who the home is for. You say it once and we remember.</p></div></li>
+    <li class="rv"><span class="num">03</span><div><h3>See the full picture</h3><p>Every shortlisted home comes with price context, paperwork status and a clear note on what to ask.</p></div></li>
+    <li class="rv"><span class="num">04</span><div><h3>Visit, decide, move in</h3><p>We book the visit and help with the agreement, loan and registration until handover.</p></div></li>
+  </ol>
+</div></section>
+
+<!-- FLASH CARD DECK: cards deal in one by one, then flip -->
+<div class="track deck" id="deck"><div class="stick"><div class="wrap dg">
+  <div class="dh"><p class="eyebrow">Know before you buy</p><h2>Five questions every buyer should ask.</h2><p class="lead">Scroll to deal each card. Keep going and every card turns over to show the answer.</p><div class="dn" id="deckN">01 / 05</div></div>
+  <div class="stackw" id="deckStack"></div>
+</div></div></div>
+
+<!-- CITIES -->
+<section id="cities"><div class="wrap">
+  <div class="sh rv"><p class="eyebrow">Five cities</p><h2>Pick your skyline.</h2></div>
+  <div class="cgrid" id="cgrid"></div>
+</div></section>
+
+<!-- WHY -->
+<section id="why" class="alt"><div class="wrap">
+  <div class="sh rv"><p class="eyebrow">What you get</p><h2>Listing sites show photos.<br>We show the full picture.</h2></div>
+  <div class="fgrid">
+    <div class="f sp rv"><span class="num">01</span><h3>Homes checked first</h3><p>We look at title, RERA status and approvals before you travel, so you only visit homes that pass.</p></div>
+    <div class="f sp rv" style="transition-delay:80ms"><span class="num">02</span><h3>Prices in context</h3><p>Each price is compared with recent deals in the same sector, not just the asking number.</p></div>
+    <div class="f sp rv" style="transition-delay:160ms"><span class="num">03</span><h3>Available when you are</h3><p>Message on WhatsApp at any hour. No forms to wait on and no office hours to work around.</p></div>
+    <div class="f sp rv"><span class="num">04</span><h3>It remembers you</h3><p>Tell us your needs once. Every suggestion after that fits your budget and your priorities.</p></div>
+    <div class="f sp rv" style="transition-delay:80ms"><span class="num">05</span><h3>Your advisor leads</h3><p>We shortlist, book visits and chase the details, so you do not have to keep asking.</p></div>
+    <div class="f sp rv" style="transition-delay:160ms"><span class="num">06</span><h3>Help after you choose</h3><p>Loan, agreement, registration and handover support from one team.</p></div>
+  </div>
+</div></section>
+
+<!-- WORD PLAYGROUND -->
+<section id="play"><div class="wrap">
+  <div class="sh rv"><p class="eyebrow">Play with it</p><h2>Throw your wishlist into place.</h2><p class="lead">Drag any word, flick it across the box and drop it into a section. We turn your picks into a message for an advisor.</p></div>
+  <div class="rv"><div class="play dk" id="playBox"><div class="zones" id="zones">
+    <div class="zone" data-z="Must have"><b>Must have</b><i></i></div>
+    <div class="zone" data-z="Nice to have"><b>Nice to have</b><i></i></div>
+    <div class="zone" data-z="Not for me"><b>Not for me</b><i></i></div>
+  </div></div></div>
+  <div class="pw"><p id="pwSum"></p><div class="acts"><a class="btn wa" id="pwWa" target="_blank" rel="noopener noreferrer">Send my wishlist on WhatsApp</a><button type="button" class="btn ghost" id="pwReset">Shuffle words</button></div></div>
+</div></section>
+
+<!-- MATCH QUIZ -->
+<section id="match"><div class="wrap">
+  <div class="sh rv"><p class="eyebrow">Free diagnostic</p><h2>Which NCR city fits your life?</h2><p class="lead">Three questions. We score all five cities and show homes in your budget.</p></div>
+  <div class="qz dk rv z"><div class="qd" id="qd"></div><div id="qs" aria-live="polite"></div></div>
+</div></section>
+
+<!-- HOMES -->
+<section id="homes"><div class="wrap">
+  <div class="sh rv"><p class="eyebrow">Homes</p><h2>Ready to visit this week.</h2><p class="lead">Sample listings. Replace them with your own in script.js.</p></div>
+  <div class="chips" id="chips" role="group" aria-label="Filter by city"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<!-- STEPS TABS -->
+<section id="steps" class="alt"><div class="wrap">
+  <div class="sh rv"><p class="eyebrow">Every stage</p><h2>One team from search to handover.</h2></div>
+  <div class="tabs rv" id="tabs" role="tablist"></div>
+  <div class="panel rv" id="panel" aria-live="polite"></div>
+</div></section>
+
+<!-- COMPARE -->
+<section id="compare"><div class="wrap">
+  <div class="sh rv"><p class="eyebrow">Compare</p><h2>What you get vs. the alternatives.</h2></div>
+  <div class="tw rv"><table>
+    <thead><tr><th>Feature</th><th>Listing portals</th><th>Walk-in brokers</th><th class="us">NCR Real Estate</th></tr></thead>
+    <tbody>
+      <tr><td>Paperwork checked before you visit</td><td>Rarely</td><td>Depends on the broker</td><td class="us">Every shortlist</td></tr>
+      <tr><td>Price compared with local deals</td><td>No</td><td>Sometimes</td><td class="us">Every home</td></tr>
+      <tr><td>Matched to your budget and lifestyle</td><td>Filters only</td><td>Depends on the broker</td><td class="us">Quiz and advisor</td></tr>
+      <tr><td>Reply when you message</td><td>Varies</td><td>Office hours</td><td class="us">WhatsApp, any day</td></tr>
+      <tr><td>Help with agreement and registration</td><td>No</td><td>Sometimes</td><td class="us">Start to finish</td></tr>
+    </tbody></table></div>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq" class="alt"><div class="wrap fqw">
+  <div class="sh rv"><p class="eyebrow">FAQ</p><h2>Questions, answered.</h2></div>
+  <div class="fqs" id="fqs"></div>
+</div></section>
+
+<!-- CTA / CONTACT -->
+<section id="contact" class="dk ctaS"><div class="wrap cg">
+  <div class="rv"><p class="eyebrow">Get started</p><h2>Stop scrolling.<br><span class="grad">Start visiting.</span></h2>
+    <p class="lead">Add your details and send them straight to our advisor on WhatsApp or Gmail. The message is written for you.</p>
+    <div class="cta"><a class="btn" id="ctaWa" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a><a class="btn ghost" id="ctaGm" target="_blank" rel="noopener noreferrer">Email us</a></div></div>
+  <form id="form" class="rv z">
+    <input id="cn" placeholder="Full name" aria-label="Full name" autocomplete="name">
+    <input id="cp" type="tel" placeholder="Phone number" aria-label="Phone number" autocomplete="tel">
+    <select id="cc" aria-label="City"></select>
+    <textarea id="cm" placeholder="Budget, size and anything else we should know" aria-label="Requirements"></textarea>
+    <div class="pv"><b>Message to the advisor</b><p id="msg"></p></div>
+    <div class="cta2">
+      <a class="btn wa" id="wa" target="_blank" rel="noopener noreferrer">Send on WhatsApp</a>
+      <a class="btn gm" id="gm" target="_blank" rel="noopener noreferrer">Send on Gmail</a>
+      <button type="button" class="btn ghost" id="copy">Copy message</button>
+    </div>
+  </form>
+</div></section>
+
+<footer class="dk"><div class="wrap fg">
+  <div><a class="logo" href="#top"><b>NCR</b><span>&lt;estate/&gt;</span></a><p>Verified homes across the capital region, with an advisor who stays until handover.</p></div>
+  <div><h4>Cities</h4><a href="#cities">Delhi</a><a href="#cities">Gurugram</a><a href="#cities">Noida</a><a href="#cities">Ghaziabad</a><a href="#cities">Faridabad</a></div>
+  <div><h4>Explore</h4><a href="#how">How it works</a><a href="#match">Free match quiz</a><a href="#homes">Homes</a><a href="#faq">FAQ</a></div>
+  <div><h4>Contact</h4><a id="fWa" target="_blank" rel="noopener noreferrer">WhatsApp</a><a id="fGm" target="_blank" rel="noopener noreferrer">Gmail</a></div>
+</div><div class="wrap fb"><span>© 2026 NCR Real Estate. All rights reserved.</span><span>Built for buyers across Delhi NCR</span></div></footer>
+
+<a class="fab" id="fab" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg></a>
+<div class="toast" id="toast" role="status"></div>
+<script>
+/* ===== 1. SETTINGS: edit these ===== */
+// Phone with country code, digits only (no + or spaces), and your Gmail address
+const CONFIG = { phone: '919999999999', email: 'a@gmail.com' };
+
+const CITY = {
+  Delhi:     { a: '#3a2a52', c: '#f08a4b', t: 'Heritage lanes, leafy colonies and the best connected address in India.', f: '₹1.2 Cr' },
+  Gurugram:  { a: '#14385c', c: '#f2b84a', t: 'Glass towers, golf-course views and a short walk to the office.', f: '₹90 L' },
+  Noida:     { a: '#1a4a5a', c: '#7fd6c2', t: 'Wide planned sectors, green parks and metro at the doorstep.', f: '₹48 L' },
+  Ghaziabad: { a: '#4a2f3e', c: '#f59e6c', t: 'Space for the family, with Delhi only a ride away.', f: '₹45 L' },
+  Faridabad: { a: '#233d63', c: '#c9a0f0', t: 'Calm neighbourhoods and plots that stay affordable.', f: '₹38 L' }
+};
+// [city, title, size, price in rupees] – sample data, replace with your real listings
+const HOMES = [
+  ['Gurugram', '3 BHK, Golf Course Road', '1,850 sq ft', 34000000],
+  ['Noida', '2 BHK, Sector 150', '1,150 sq ft', 11000000],
+  ['Delhi', '4 BHK Floor, Greater Kailash', '2,400 sq ft', 62000000],
+  ['Ghaziabad', '3 BHK, Indirapuram', '1,420 sq ft', 14500000],
+  ['Faridabad', 'Residential Plot, Sector 85', '200 sq yd', 8200000],
+  ['Noida', 'Studio, Sector 62', '480 sq ft', 4800000],
+  ['Gurugram', 'Penthouse, Sector 54', '4,100 sq ft', 78000000],
+  ['Delhi', '2 BHK, Dwarka Sector 12', '980 sq ft', 12000000]
+];
+const AREAS = ['Golf Course Road', 'Sector 150, Noida', 'Greater Kailash', 'Indirapuram', 'Cyber City', 'Dwarka', 'Noida Expressway', 'Sohna Road', 'Vasant Kunj', 'Raj Nagar Extension', 'Sector 62, Noida', 'Aerocity', 'Sector 85, Faridabad', 'Yamuna Expressway', 'South City', 'Vaishali', 'Greater Noida West', 'Saket'];
+
+/* ===== 2. HELPERS ===== */
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => [...document.querySelectorAll(s)];
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const seg = (p, a, b) => clamp((p - a) / (b - a));
+const ease = (t) => 1 - Math.pow(1 - t, 3);
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const waLink = (msg) => 'https://wa.me/' + CONFIG.phone + '?text=' + encodeURIComponent(msg);
+const gmLink = (su, body) => 'https://mail.google.com/mail/?view=cm&fs=1&to=' + CONFIG.email + '&su=' + encodeURIComponent(su) + '&body=' + encodeURIComponent(body);
+const fmt = (n) => n >= 1e7 ? '₹' + (n / 1e7).toFixed(2).replace(/\.?0+$/, '') + ' Cr'
+  : n >= 1e5 ? '₹' + (n / 1e5).toFixed(1).replace(/\.0$/, '') + ' L' : '₹' + Math.round(n).toLocaleString('en-IN');
+
+function rng(s) { return () => (s = Math.imul(s ^ (s >>> 15), 1 | s), s = (s + Math.imul(s ^ (s >>> 7), 61 | s)) ^ s, ((s ^ (s >>> 14)) >>> 0) / 4294967296); }
+function layer(seed, min, max, fill, wins, op, W, H) {
+  const r = rng(seed); let x = -20, b = '', w = '';
+  while (x < W + 40) {
+    const bw = W / 36 + r() * W / 20, bh = min + r() * (max - min), y = H - bh;
+    b += `<rect x="${x}" y="${y}" width="${bw}" height="${bh}"/>`;
+    if (r() > 0.7) b += `<rect x="${x + bw / 2 - 2}" y="${y - 20}" width="4" height="20"/>`;
+    if (wins) for (let wy = y + 12; wy < H - 8; wy += 16) for (let wx = x + 8; wx < x + bw - 8; wx += 14) if (r() > 0.74) w += `<rect x="${wx}" y="${wy}" width="5" height="7"/>`;
+    x += bw + r() * 8;
+  }
+  return `<g fill="${fill}" opacity="${op}">${b}</g><g fill="#ffd98a" opacity=".85">${w}</g>`;
+}
+function art(c, i, h, w) {
+  const o = CITY[c];
+  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="g${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${o.a}"/><stop offset="1" stop-color="${o.c}"/></linearGradient></defs><rect width="${w}" height="${h}" fill="url(#g${i})"/><circle cx="${w * (0.25 + (i % 3) * 0.25)}" cy="${h * 0.3}" r="${h * 0.1}" fill="#fff6dc" opacity=".85"/>${layer(i * 5 + 2, h * 0.2, h * 0.55, '#0a0d14', 1, 0.9, w, h)}</svg>`;
+}
+
+/* scroll-linked progress for tall "track" sections (smoothly eased) */
+function scrub(track, fn) {
+  let cur = 0, tgt = 0, raf = 0;
+  const tick = () => { cur = lerp(cur, tgt, 0.14); if (Math.abs(cur - tgt) < 0.0004) cur = tgt; fn(cur); raf = cur === tgt ? 0 : requestAnimationFrame(tick); };
+  const calc = () => { const r = track.getBoundingClientRect(); tgt = clamp(-r.top / (r.height - innerHeight)); if (!raf) raf = requestAnimationFrame(tick); };
+  calc(); addEventListener('scroll', calc, { passive: true }); addEventListener('resize', calc);
+}
+/* reveal on scroll */
+const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: 0.12 });
+const watch = (el) => io.observe(el);
+
+/* links that open WhatsApp / Gmail */
+['#navWa', '#heroWa', '#ctaWa', '#fWa', '#fab'].forEach((s) => { $(s).href = waLink("Hi NCR Real Estate, I'd like help finding a home."); });
+['#ctaGm', '#fGm'].forEach((s) => { $(s).href = gmLink('Home enquiry', "Hi NCR Real Estate, I'd like help finding a home."); });
+
+/* ===== 3. NAV + POINTER EFFECTS ===== */
+addEventListener('scroll', () => $('#nav').classList.toggle('solid', scrollY > 40), { passive: true });
+document.addEventListener('pointermove', (e) => {
+  const s = e.target.closest && e.target.closest('.sp');
+  if (s) { const r = s.getBoundingClientRect(); s.style.setProperty('--mx', e.clientX - r.left + 'px'); s.style.setProperty('--my', e.clientY - r.top + 'px'); }
+});
+
+/* ===== 4. HERO: live walkthrough mock ===== */
+$('#mockArt').innerHTML = art('Gurugram', 3, 150, 640);
+const hero = $('#top');
+hero.addEventListener('pointermove', (e) => {
+  const r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+  hero.style.setProperty('--hx', (x + 0.5) * 100 + '%'); hero.style.setProperty('--hy', (y + 0.5) * 100 + '%');
+  if (!reduce && innerWidth > 980) $('#mock').style.transform = `rotateY(${-6 + x * 8}deg) rotateX(${3 - y * 6}deg)`;
+});
+const CHAT = [
+  ['You', 'Is it close to a metro station?'],
+  ['Advisor', 'Yes, about an 8 minute walk. The building has its occupancy certificate and a clear title.'],
+  ['You', 'What will the total cost look like?'],
+  ['Advisor', 'I will add stamp duty, registration and parking to the price, so there are no surprises.']
+];
+async function runChat() {
+  const box = $('#chat');
+  if (reduce) { box.innerHTML = CHAT.map((m) => `<div class="msg ${m[0] === 'You' ? 'you' : 'adv'}"><small>${m[0]}</small><p>${m[1]}</p></div>`).join(''); return; }
+  for (;;) {
+    box.innerHTML = '';
+    for (const [who, txt] of CHAT) {
+      const m = document.createElement('div'); m.className = 'msg ' + (who === 'You' ? 'you' : 'adv');
+      m.innerHTML = `<small>${who}</small><p class="cur"></p>`; box.append(m);
+      const p = m.querySelector('p');
+      for (const ch of txt) { p.textContent += ch; await sleep(who === 'You' ? 30 : 18); }
+      p.classList.remove('cur'); await sleep(650);
+    }
+    await sleep(3800);
+  }
+}
+runChat();
+let secs = 283; setInterval(() => { secs++; $('#clock').textContent = String(Math.floor(secs / 60)).padStart(2, '0') + ':' + String(secs % 60).padStart(2, '0'); }, 1000);
+setTimeout(() => $$('.sb i').forEach((i) => { i.style.width = i.dataset.w + '%'; }), 900);
+
+/* ===== 5. AREA MARQUEE ===== */
+const pills = (a) => a.map((x) => `<span class="pill"><i></i>${x}</span>`).join('');
+$('#mar1').innerHTML = pills(AREAS) + pills(AREAS);
+$('#mar2').innerHTML = pills([...AREAS].reverse()) + pills([...AREAS].reverse());
+
+/* ===== 6. STORY: night turns to morning, words light up ===== */
+$('#sil').innerHTML = layer(7, 60, 170, '#101d33', 0, 0.8, 1440, 420) + layer(3, 70, 260, '#070b14', 1, 1, 1440, 420);
+$('#stH').innerHTML = $('#stH').dataset.t.split(' ').map((w) => `<span class="w">${w}</span>`).join(' ');
+const WS = $$('#stH .w');
+scrub($('#story'), (p) => {
+  WS.forEach((w, i) => { const a = i / WS.length * 0.55; w.style.opacity = 0.16 + 0.84 * seg(p, a, a + 0.07); });
+  const f = seg(p, 0.62, 0.8);
+  $('#stP').style.opacity = f; $('#stP').style.transform = `translateY(${(1 - f) * 24}px)`;
+  $('#skyM').style.opacity = seg(p, 0.12, 0.85);
+  $('#sun2').style.transform = `translate(-50%,${lerp(70, 0, ease(seg(p, 0.1, 0.9)))}vh)`;
+  $('.story .stars').style.opacity = 1 - seg(p, 0.1, 0.55);
+});
+
+/* ===== 7. CITIES ===== */
+$('#cgrid').innerHTML = Object.keys(CITY).map((c, i) => {
+  const n = HOMES.filter((h) => h[0] === c).length;
+  return `<button class="cd sp rv" data-c="${c}" style="transition-delay:${i * 70}ms">${art(c, i + 20, 130, 300)}<div><h3>${c}</h3><small>${CITY[c].t}</small><span>From ${CITY[c].f} · ${n} home${n === 1 ? '' : 's'} →</span></div></button>`;
+}).join('');
+$('#cgrid').addEventListener('click', (e) => { const b = e.target.closest('[data-c]'); if (b) { setFilter(b.dataset.c); $('#homes').scrollIntoView({ behavior: 'smooth' }); } });
+
+/* ===== 8. CITY MATCH QUIZ ===== */
+const QS = [
+  { q: 'What is your budget?', o: [['Under ₹50 L', [0, 5e6]], ['₹50 L to ₹1.5 Cr', [5e6, 15e6]], ['₹1.5 Cr to ₹5 Cr', [15e6, 5e7]], ['Above ₹5 Cr', [5e7, 1e10]]] },
+  { q: 'What matters most to you?', o: [['A short commute and metro nearby', 'commute'], ['Green parks and open space', 'green'], ['Premium towers and amenities', 'premium'], ['Heritage and a central address', 'heritage']] },
+  { q: 'Who is the home for?', o: [['Just me', 'solo'], ['Me and my partner', 'couple'], ['My family with kids', 'family'], ['An investment', 'invest']] }
+];
+// How strongly each city fits each priority (0 to 3): a starting point, edit to match your own view
+const PROF = {
+  Delhi: { commute: 3, green: 1, premium: 2, heritage: 3 }, Gurugram: { commute: 2, green: 1, premium: 3, heritage: 0 },
+  Noida: { commute: 2, green: 3, premium: 2, heritage: 0 }, Ghaziabad: { commute: 1, green: 2, premium: 1, heritage: 0 },
+  Faridabad: { commute: 1, green: 2, premium: 0, heritage: 0 }
+};
+const WHO = {
+  solo: { Gurugram: 2, Delhi: 2, Noida: 1 }, couple: { Noida: 2, Gurugram: 1, Delhi: 1 },
+  family: { Noida: 2, Ghaziabad: 2, Faridabad: 1, Gurugram: 1 }, invest: { Gurugram: 2, Noida: 2, Delhi: 1 }
+};
+let qStep = 0, qAns = [];
+
+function odo(el, val) {   // rolling-digit counter
+  el.innerHTML = [...String(val)].map((d) => `<span class="od"><span class="odc" data-d="${d}">${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `<i>${n}</i>`).join('')}</span></span>`).join('') + '<em>%</em>';
+  requestAnimationFrame(() => requestAnimationFrame(() => el.querySelectorAll('.odc').forEach((c, k) => { c.style.transitionDelay = k * 130 + 'ms'; c.style.transform = `translateY(${-c.dataset.d * 10}%)`; })));
+}
+function radar(c) {
+  const ax = ['commute', 'green', 'premium', 'heritage'], lab = ['Commute', 'Green', 'Premium', 'Heritage'];
+  const pt = (i, v) => { const a = -Math.PI / 2 + i * Math.PI / 2; return [100 + Math.cos(a) * 70 * v, 100 + Math.sin(a) * 70 * v]; };
+  const ring = (v) => ax.map((_, i) => pt(i, v).join(',')).join(' ');
+  return `<svg class="radar" viewBox="0 0 200 200" aria-label="${c} profile">` +
+    [1 / 3, 2 / 3, 1].map((v) => `<polygon points="${ring(v)}" fill="none" stroke="currentColor" opacity=".3"/>`).join('') +
+    ax.map((_, i) => `<line x1="100" y1="100" x2="${pt(i, 1)[0]}" y2="${pt(i, 1)[1]}" stroke="currentColor" opacity=".25"/>`).join('') +
+    `<polygon class="rpoly" points="${ax.map((k, i) => pt(i, Math.max(0.08, PROF[c][k] / 3)).join(',')).join(' ')}" fill="rgba(255,255,255,.35)" stroke="#fff" stroke-width="2"/>` +
+    lab.map((l, i) => { const p = pt(i, 1.3); return `<text x="${p[0]}" y="${p[1]}" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="currentColor">${l}</text>`; }).join('') + '</svg>';
+}
+function qRender() {
+  const st = $('#qs');
+  $('#qd').innerHTML = QS.map((_, i) => `<i class="${i <= qStep ? 'on' : ''}"></i>`).join('');
+  if (qStep < QS.length) {
+    const q = QS[qStep];
+    st.innerHTML = `<div class="slide"><h3 class="qh">${q.q}</h3><div class="opts">${q.o.map((o, i) => `<button class="mo" data-i="${i}">${o[0]}</button>`).join('')}</div></div>`;
+    return;
+  }
+  const [bud, pri, who] = qAns.map((a, i) => QS[i].o[a]);
+  const [lo, hi] = bud[1], inB = (h) => h[3] >= lo && h[3] < hi;
+  const score = {};
+  Object.keys(CITY).forEach((c) => { score[c] = PROF[c][pri[1]] * 2 + (WHO[who[1]][c] || 0) + Math.min(2, HOMES.filter((h) => h[0] === c && inB(h)).length) * 2; });
+  const rank = Object.keys(score).sort((a, b) => score[b] - score[a]), best = rank[0];
+  const fit = (c) => Math.round(score[c] / 12 * 100);
+  let list = HOMES.map((h, i) => ({ h, i })).filter((o) => o.h[0] === best && inB(o.h));
+  const exact = list.length > 0;
+  if (!exact) { const mid = (lo + Math.min(hi, 2e8)) / 2; list = HOMES.map((h, i) => ({ h, i })).filter((o) => o.h[0] === best).sort((a, b) => Math.abs(a.h[3] - mid) - Math.abs(b.h[3] - mid)).slice(0, 2); }
+  const msg = `Hi NCR Real Estate, I took your city quiz. Budget: ${bud[0]}. Priority: ${pri[0].toLowerCase()}. Home for: ${who[0].toLowerCase()}. My top match was ${best}. Please share suitable homes.`;
+  st.innerHTML = `<div class="slide res">
+    <div class="best" style="--a:${CITY[best].a};--c:${CITY[best].c}"><small>Your best match</small><h3>${best}</h3><p>${CITY[best].t}</p>
+      <div class="fit"><div class="fitn" id="fitn"></div><span>city fit score</span></div>${radar(best)}</div>
+    <div><div class="cb">${rank.map((c) => `<div><span>${c}</span><div class="bar"><i data-w="${fit(c)}"></i></div><b>${fit(c)}%</b></div>`).join('')}</div>
+      <h4>${exact ? 'Homes that fit your budget' : 'Closest homes in ' + best}</h4>
+      <div class="mhs">${list.map((o) => homeCard(o.h, o.i + 50, false)).join('')}</div>
+      <div class="acts"><a class="btn wa" target="_blank" rel="noopener noreferrer" href="${waLink(msg)}">Chat about these homes</a>
+      <button class="btn" data-all="${best}">See all homes in ${best}</button><button class="btn ghost" data-redo="1">Start over</button></div></div></div>`;
+  odo($('#fitn'), fit(best));
+  requestAnimationFrame(() => requestAnimationFrame(() => { st.querySelectorAll('.cb .bar i').forEach((i) => { i.style.width = i.dataset.w + '%'; }); st.querySelector('.radar').classList.add('on'); }));
+}
+$('#qs').addEventListener('click', (e) => {
+  const o = e.target.closest('.mo'), a = e.target.closest('[data-all]'), r = e.target.closest('[data-redo]');
+  if (o) { qAns[qStep] = +o.dataset.i; qStep++; qRender(); }
+  else if (a) { setFilter(a.dataset.all); $('#homes').scrollIntoView({ behavior: 'smooth' }); }
+  else if (r) { qStep = 0; qAns = []; qRender(); }
+});
+
+/* ===== 9. HOMES ===== */
+function homeCard(h, i, visit) {
+  const m = `Hi NCR Real Estate, I'd like to visit: ${h[1]}, ${h[0]} (${fmt(h[3])}). Please share available slots.`;
+  return `<article class="card sp">${art(h[0], i, 190, 320)}<div class="in"><small>${h[0]}</small><h3>${h[1]}</h3><div class="meta"><span>${h[2]}</span><b>${fmt(h[3])}</b></div>${visit ? `<a class="visit" target="_blank" rel="noopener noreferrer" href="${waLink(m)}">Book a visit on WhatsApp</a>` : ''}</div></article>`;
+}
+$('#chips').innerHTML = ['All', ...Object.keys(CITY)].map((c) => `<button data-f="${c}" aria-pressed="false">${c}</button>`).join('');
+$('#chips').addEventListener('click', (e) => { const b = e.target.closest('[data-f]'); if (b) setFilter(b.dataset.f); });
+function setFilter(f) {
+  $$('#chips button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.f === f));
+  $('#grid').innerHTML = HOMES.map((h, i) => ({ h, i })).filter((o) => f === 'All' || o.h[0] === f)
+    .map((o, k) => `<div class="rv z" style="transition-delay:${(k % 3) * 90}ms">${homeCard(o.h, o.i, true)}</div>`).join('');
+  $$('#grid .rv').forEach(watch);
+}
+
+/* ===== 10. STAGES TABS ===== */
+const STEPS = {
+  Search: ['Tell us your budget and city', 'Share what you want and we shortlist homes that fit, with prices compared to the local area.', ['Budget and city noted', 'Shortlist of matching homes', 'Price context for each home', 'Sent to you on WhatsApp']],
+  Visit: ['See it in person, prepared', 'We book the visit and send you a short list of questions to ask on site.', ['Visit slot confirmed', 'Questions to ask the seller', 'Route and parking details', 'Follow-up notes after the visit']],
+  Paperwork: ['Know what is real before you pay', 'Title, RERA status, approvals and dues are checked, and anything unclear is flagged early.', ['Title and ownership checked', 'RERA status confirmed', 'Approvals and dues reviewed', 'Clear summary in plain words']],
+  Loan: ['Line up your funding', 'We help you compare lenders and get your documents ready so approval moves faster.', ['Eligibility explained', 'Lender options compared', 'Documents checklist', 'Approval tracked with you']],
+  Registration: ['Close it properly', 'We stay with you through the agreement, stamp duty, registration and handover.', ['Agreement reviewed', 'Stamp duty and registration booked', 'Possession checks', 'Keys in your hand']]
+};
+let tab = 'Search';
+$('#tabs').innerHTML = Object.keys(STEPS).map((t) => `<button role="tab" data-t="${t}" aria-selected="false">${t}</button>`).join('') + '<span class="ind" id="ind"></span>';
+function tabRender() {
+  $$('#tabs button').forEach((b) => { const on = b.dataset.t === tab; b.setAttribute('aria-selected', on); if (on) { $('#ind').style.left = b.offsetLeft + 'px'; $('#ind').style.width = b.offsetWidth + 'px'; } });
+  const s = STEPS[tab];
+  $('#panel').innerHTML = `<div class="slide"><h3>${s[0]}</h3><p>${s[1]}</p></div><ul class="tl">${s[2].map((x) => `<li><i></i>${x}</li>`).join('')}</ul>`;
+}
+$('#tabs').addEventListener('click', (e) => { const b = e.target.closest('[data-t]'); if (b) { tab = b.dataset.t; tabRender(); } });
+addEventListener('resize', tabRender);
+
+/* ===== 11. FAQ ===== */
+const FAQ = [
+  ['How do I book a visit?', 'Press "Book a visit on WhatsApp" on any home, or message us. We confirm a slot with you and the seller.'],
+  ['Are the homes checked?', 'We review title, RERA status and approvals before we shortlist a home, and tell you clearly if something is unclear.'],
+  ['Which cities do you cover?', 'Delhi, Gurugram, Noida, Ghaziabad and Faridabad, across the main residential sectors and corridors.'],
+  ['Can you help with a home loan?', 'Yes. We help you compare lenders, prepare documents and keep the application moving.'],
+  ['What happens after I send a message?', 'Your message arrives straight in our WhatsApp or Gmail. An advisor replies with a shortlist that fits what you told us.'],
+  ['How do I know a price is fair?', 'We compare each price with recent deals in the same sector and tell you where it sits against the local range.']
+];
+$('#fqs').innerHTML = FAQ.map((f) => `<div class="fq rv"><button aria-expanded="false">${f[0]}<i></i></button><div class="a"><div><p>${f[1]}</p></div></div></div>`).join('');
+$('#fqs').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  const q = b.parentElement, open = !q.classList.contains('open');
+  $$('#fqs .fq').forEach((x) => { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', false); });
+  if (open) { q.classList.add('open'); b.setAttribute('aria-expanded', true); }
+});
+
+/* ===== 12. CONTACT (WhatsApp / Gmail, nothing is stored on a server) ===== */
+$('#cc').innerHTML = Object.keys(CITY).map((c) => `<option>${c}</option>`).join('');
+function updateMsg() {
+  const n = $('#cn').value, p = $('#cp').value, c = $('#cc').value, m = $('#cm').value;
+  const msg = `Hi NCR Real Estate, I'm ${n || '(your name)'}. I'm looking for a home in ${c}.${m ? ' ' + m : ''} Please call me on ${p || '(my number)'}.`;
+  $('#msg').textContent = msg; $('#wa').href = waLink(msg); $('#gm').href = gmLink('Home enquiry: ' + c, msg);
+  return msg;
+}
+['cn', 'cp', 'cc', 'cm'].forEach((id) => $('#' + id).addEventListener('input', updateMsg));
+$('#form').addEventListener('submit', (e) => e.preventDefault());
+$('#copy').addEventListener('click', () => {
+  if (!navigator.clipboard) return;
+  navigator.clipboard.writeText(updateMsg()).then(() => { const t = $('#toast'); t.textContent = 'Message copied. Paste it anywhere.'; t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 2500); }).catch(() => {});
+});
+
+/* ===== 12b. FLASH CARD DECK (scroll deals the cards, then flips them) ===== */
+const DECK = [
+  ['Is the project RERA registered?', "Search the project name on your state's RERA website and note the registration number before you pay anything."],
+  ['Who really owns it?', "Match the seller's name to the title deed and ask for the chain of earlier sale deeds."],
+  ['What is the real total cost?', 'Add stamp duty, registration, parking and maintenance deposits to the price. Ask for the full number in writing.'],
+  ['Is it legal to live in?', 'A ready home needs a completion or occupancy certificate. Ask to see it.'],
+  ['How is the commute at 9 am?', 'Visit at rush hour. Time the route to your office and to the nearest metro station.']
+];
+const DCOL = [['#14385c', '#f2b84a'], ['#3a2a52', '#f08a4b'], ['#1a4a5a', '#7fd6c2'], ['#4a2f3e', '#f59e6c'], ['#233d63', '#c9a0f0']];
+const DROT = [-3, 2.5, -1.5, 3, -2];
+$('#deckStack').innerHTML = DECK.map((d, i) => `<div class="fc"><div class="fi"><div class="ff" style="--c1:${DCOL[i][0]};--c2:${DCOL[i][1]}"><span class="num">0${i + 1}</span><div><h3>${d[0]}</h3></div><small>Keep scrolling to turn the card</small></div><div class="fb2"><span class="num">Question 0${i + 1} · Answer</span><p>${d[1]}</p></div></div></div>`).join('');
+const FC = $$('.fc');
+scrub($('#deck'), (p) => {
+  const n = FC.length, L = 0.9 / n, s0 = 0.03;
+  const e = FC.map((_, i) => ease(seg(p, s0 + i * L, s0 + i * L + L * 0.55)));
+  FC.forEach((c, i) => {
+    let depth = 0; for (let k = i + 1; k < n; k++) depth += e[k];
+    c.style.opacity = e[i];
+    c.style.transform = `translateY(${(1 - e[i]) * 115}%) translateY(${-depth * 18}px) rotate(${DROT[i] * e[i] + (1 - e[i]) * 8}deg) scale(${1 - depth * 0.05})`;
+    c.firstChild.style.transform = `rotateY(${ease(seg(p, s0 + i * L + L * 0.55, s0 + i * L + L * 0.85)) * 180}deg)`;
+  });
+  $('#deckN').textContent = String(Math.max(1, e.filter((v) => v > 0.5).length)).padStart(2, '0') + ' / 0' + n;
+});
+
+/* ===== 12c. WORD PLAYGROUND (drag, throw, catch in a box) ===== */
+const WORDS = ['Metro nearby', 'Big balcony', 'Quiet street', 'Park view', 'Good schools', 'Gated society', 'Parking', 'Gym', 'Sunlight', 'Pet friendly', 'Power backup', 'Low maintenance', 'Vastu', 'Near office', 'Swimming pool', 'Lift'];
+const ZN = ['Must have', 'Nice to have', 'Not for me'], SC = 0.82;
+const box = $('#playBox');
+let zr = [], PW = 0, PH = 0, ord = 0, act = null, vis = false, loopOn = false, last = 0;
+const chips = WORDS.map((w) => { const el = document.createElement('button'); el.type = 'button'; el.className = 'wd'; el.textContent = w; box.append(el); return { el, w, x: 0, y: 0, vx: 0, vy: 0, zone: null, drag: false, touched: false, wd: 0, ht: 0, order: 0, lm: 0, ox: 0, oy: 0 }; });
+const put = (c) => { c.el.style.transform = `translate(${c.x}px,${c.y}px)` + (c.zone ? ` scale(${SC})` : ''); };
+function measure() {
+  PW = box.offsetWidth; PH = box.offsetHeight; const zs = $('#zones');
+  zr = $$('#zones .zone').map((z) => ({ n: z.dataset.z, el: z, x: zs.offsetLeft + z.offsetLeft, y: zs.offsetTop + z.offsetTop, w: z.offsetWidth, h: z.offsetHeight }));
+  chips.forEach((c) => { c.wd = c.el.offsetWidth; c.ht = c.el.offsetHeight; });
+}
+const zoneAt = (c) => { const cx = c.x + c.wd / 2, cy = c.y + c.ht / 2; return zr.find((z) => cx >= z.x && cx <= z.x + z.w && cy >= z.y && cy <= z.y + z.h); };
+function layoutZones() {
+  zr.forEach((z) => {
+    let x = z.x + 10, y = z.y + 34;
+    chips.filter((c) => c.zone === z.n).sort((a, b) => a.order - b.order).forEach((c) => {
+      const w = c.wd * SC, h = c.ht * SC;
+      if (x + w > z.x + z.w - 8 && x > z.x + 10) { x = z.x + 10; y += h + 6; }
+      c.x = x; c.y = y; put(c); x += w + 6;
+    });
+  });
+}
+function sum() {
+  const g = (n) => chips.filter((c) => c.zone === n).sort((a, b) => a.order - b.order).map((c) => c.w);
+  const [m, n, x] = ZN.map(g), any = m.length + n.length + x.length;
+  zr.forEach((z, i) => { z.el.querySelector('i').textContent = [m, n, x][i].length || ''; });
+  $('#pwSum').textContent = any ? `Must have: ${m.join(', ') || 'none yet'}. Nice to have: ${n.join(', ') || 'none yet'}. Not for me: ${x.join(', ') || 'none yet'}.` : 'Drag, flick and drop words into the boxes to build your wishlist.';
+  $('#pwWa').href = waLink(any ? `Hi NCR Real Estate, here is my home wishlist. Must have: ${m.join(', ') || '-'}. Nice to have: ${n.join(', ') || '-'}. Not for me: ${x.join(', ') || '-'}. Please suggest homes that fit.` : "Hi NCR Real Estate, I'd like help finding a home.");
+}
+function dock(c, z) {
+  c.zone = z.n; c.order = ++ord; c.vx = c.vy = 0; c.el.classList.add('docked', 'pop'); setTimeout(() => c.el.classList.remove('pop'), 450);
+  layoutZones(); sum();
+}
+function scatter() {
+  measure(); const top = zr.length ? zr[0].y : PH * 0.6;
+  chips.forEach((c) => {
+    c.zone = null; c.touched = false; c.drag = false; c.el.classList.remove('docked', 'drag');
+    c.x = 16 + Math.random() * Math.max(10, PW - c.wd - 32); c.y = 14 + Math.random() * Math.max(10, top - c.ht - 34);
+    const a = Math.random() * 6.28, s = reduce ? 0 : 25 + Math.random() * 35; c.vx = Math.cos(a) * s; c.vy = Math.sin(a) * s; put(c);
+  });
+  sum();
+}
+function step(dt) {
+  chips.forEach((c) => {
+    if (c.drag || c.zone) return;
+    c.x += c.vx * dt; c.y += c.vy * dt;
+    if (c.touched) { const d = Math.exp(-0.55 * dt); c.vx *= d; c.vy *= d; }
+    const mx = PW - c.wd, my = PH - c.ht;
+    if (c.x < 0) { c.x = 0; c.vx = Math.abs(c.vx) * 0.85; } else if (c.x > mx) { c.x = mx; c.vx = -Math.abs(c.vx) * 0.85; }
+    if (c.y < 0) { c.y = 0; c.vy = Math.abs(c.vy) * 0.85; } else if (c.y > my) { c.y = my; c.vy = -Math.abs(c.vy) * 0.85; }
+    if (c.touched) { const z = zoneAt(c); if (z) dock(c, z); }
+    put(c);
+  });
+}
+box.addEventListener('pointerdown', (e) => {
+  const el = e.target.closest('.wd'); if (!el) return;
+  const c = chips.find((k) => k.el === el); if (!c) return;
+  e.preventDefault(); act = c; c.drag = true; c.touched = true;
+  if (c.zone) { c.zone = null; c.el.classList.remove('docked'); layoutZones(); sum(); }
+  c.el.classList.add('drag');
+  const r = box.getBoundingClientRect(); c.ox = e.clientX - r.left - c.x; c.oy = e.clientY - r.top - c.y; c.vx = c.vy = 0; c.lm = performance.now(); put(c);
+  if (el.setPointerCapture) { try { el.setPointerCapture(e.pointerId); } catch (_) {} }
+});
+box.addEventListener('pointermove', (e) => {
+  if (!act) return;
+  const r = box.getBoundingClientRect(), now = performance.now(), dt = Math.max(0.008, (now - act.lm) / 1000);
+  const nx = clamp(e.clientX - r.left - act.ox, -10, PW - act.wd + 10), ny = clamp(e.clientY - r.top - act.oy, -10, PH - act.ht + 10);
+  act.vx = lerp(act.vx, (nx - act.x) / dt, 0.4); act.vy = lerp(act.vy, (ny - act.y) / dt, 0.4);
+  const sp = Math.hypot(act.vx, act.vy); if (sp > 2200) { act.vx *= 2200 / sp; act.vy *= 2200 / sp; }
+  act.x = nx; act.y = ny; act.lm = now; put(act);
+  const z = zoneAt(act); zr.forEach((q) => q.el.classList.toggle('hot', q === z));
+});
+const endDrag = () => {
+  if (!act) return; const c = act; act = null; c.drag = false; c.el.classList.remove('drag'); zr.forEach((q) => q.el.classList.remove('hot'));
+  if (performance.now() - c.lm > 90) c.vx = c.vy = 0;
+  const z = zoneAt(c); if (z) dock(c, z);
+};
+addEventListener('pointerup', endDrag); addEventListener('pointercancel', endDrag);
+function loop(t) { if (!vis) { loopOn = false; return; } const dt = Math.min(0.04, (t - last) / 1000); last = t; step(dt); requestAnimationFrame(loop); }
+new IntersectionObserver(([e]) => { vis = e.isIntersecting; if (vis && !loopOn) { loopOn = true; last = performance.now(); requestAnimationFrame(loop); } }).observe(box);
+$('#pwReset').addEventListener('click', scatter);
+addEventListener('resize', () => { measure(); chips.forEach((c) => { if (!c.zone) { c.x = clamp(c.x, 0, PW - c.wd); c.y = clamp(c.y, 0, PH - c.ht); put(c); } }); layoutZones(); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { measure(); layoutZones(); });
+
+/* ===== 12d. TEXT ANIMATION: headings rise word by word, labels decode ===== */
+function splitH(h) {
+  let k = 0;
+  [...h.childNodes].forEach((n) => {
+    if (n.nodeType === 3) {
+      const f = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach((t) => {
+        if (!t.trim()) { f.append(t); return; }
+        const sw = document.createElement('span'); sw.className = 'sw'; sw.innerHTML = `<span class="si" style="transition-delay:${k++ * 70}ms">${t}</span>`; f.append(sw);
+      });
+      n.replaceWith(f);
+    } else if (n.nodeName !== 'BR') {
+      const sw = document.createElement('span'), si = document.createElement('span'); sw.className = 'sw'; si.className = 'si'; si.style.transitionDelay = k++ * 70 + 'ms';
+      n.replaceWith(sw); sw.append(si); si.append(n);
+    }
+  });
+  h.classList.add('sp-h'); hio.observe(h);
+}
+const hio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); hio.unobserve(e.target); } }), { threshold: 0.3 });
+const CH = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789/<>';
+function scramble(el) {
+  const t = el.dataset.t || (el.dataset.t = el.textContent); let f = 0; const n = 18;
+  const id = setInterval(() => { f++; el.textContent = [...t].map((c, i) => c === ' ' ? ' ' : (i < f * t.length / n ? c : CH[Math.floor(Math.random() * CH.length)])).join(''); if (f >= n) { clearInterval(id); el.textContent = t; } }, 35);
+}
+const eio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { scramble(e.target); eio.unobserve(e.target); } }), { threshold: 0.6 });
+$$('.sh h2, .howh h2, .dh h2, .ctaS h2').forEach(splitH);
+if (!reduce) $$('.eyebrow:not(.c)').forEach((el) => eio.observe(el));
+
+/* ===== 13. START ===== */
+$$('.rv').forEach(watch);
+setFilter('All'); qRender(); tabRender(); updateMsg(); measure(); scatter();
+addEventListener('load', tabRender);
+</script>
+</body>
+</html>
